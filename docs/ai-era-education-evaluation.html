@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="이지영 교수는 AI 시대에 인간을 평가하는 방식과 교육의 본질에 대한 근본적인 질문을 던집니다. 과거의 정답 찾기식 교육에서 벗어나, 급변하는 사회에서 인간 고유의 가치를 지키고 행복을 재정의하는 교육의 필요성을 강조하며 AI 윤리, 감시, 선택의 문제 등을 깊이 있게">
+    <title>AI 시대, 수능만으로는 부족해! 진짜 '인간성'을 평가하는 법 - 영상 요약</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --bg-primary: #0f0f1a;
+            --bg-secondary: #1a1a2e;
+            --bg-card: rgba(30, 30, 50, 0.8);
+            --text-primary: #e8e8f0;
+            --text-secondary: #a0a0b8;
+            --accent-1: #ff6b6b;
+            --accent-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --card-border: rgba(255,255,255,0.06);
+        }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.7;
+        }
+
+        /* Top Nav */
+        .topnav {
+            padding: 16px 24px;
+            border-bottom: 1px solid var(--card-border);
+            background: rgba(15,15,26,0.9);
+            backdrop-filter: blur(12px);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .topnav a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: color 0.2s;
+        }
+        .topnav a:hover { color: var(--text-primary); }
+
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 40px 20px 60px;
+        }
+
+        /* Meta Info */
+        .meta-bar {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+        .category-badge {
+            background: linear-gradient(135deg, #ff6b6b, #ee5a24);
+            color: white;
+            font-size: 0.8rem;
+            font-weight: 600;
+            padding: 4px 14px;
+            border-radius: 8px;
+        }
+        .keyword-tag {
+            background: rgba(102,126,234,0.15);
+            color: #98a8f8;
+            padding: 3px 10px;
+            border-radius: 20px;
+            font-size: 0.78rem;
+        }
+        .meta-stat {
+            background: rgba(255, 255, 255, 0.05);
+            color: var(--text-secondary);
+            padding: 3px 12px;
+            border-radius: 20px;
+            font-size: 0.78rem;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            border: 1px solid rgba(255, 255, 255, 0.03);
+        }
+
+        h1 {
+            font-size: clamp(1.6rem, 4vw, 2.4rem);
+            font-weight: 800;
+            line-height: 1.3;
+            margin-bottom: 28px;
+            letter-spacing: -0.02em;
+        }
+
+        /* Video Player */
+        .video-wrapper {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            border-radius: 16px;
+            margin-bottom: 36px;
+            box-shadow: 0 12px 40px rgba(0,0,0,0.4);
+        }
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            border: 0;
+            border-radius: 16px;
+        }
+
+        /* Section */
+        .section {
+            background: var(--bg-card);
+            border: 1px solid var(--card-border);
+            border-radius: 16px;
+            padding: 28px;
+            margin-bottom: 28px;
+            backdrop-filter: blur(10px);
+        }
+        .section-title {
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .section p {
+            color: var(--text-secondary);
+            font-size: 1rem;
+            margin-bottom: 16px;
+        }
+        .points-list {
+            list-style: none;
+            padding: 0;
+        }
+        .points-list li {
+            position: relative;
+            padding: 12px 0 12px 28px;
+            border-bottom: 1px solid rgba(255,255,255,0.04);
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+        }
+        .points-list li:last-child { border-bottom: none; }
+        .points-list li::before {
+            content: '▸';
+            position: absolute;
+            left: 0;
+            color: #667eea;
+            font-weight: bold;
+        }
+        .point-title {
+            color: var(--text-primary);
+            font-weight: 700;
+        }
+
+        /* Blog Article Section */
+        .blog-article {
+            background: var(--bg-card);
+            border: 1px solid var(--card-border);
+            border-radius: 16px;
+            padding: 36px 32px;
+            margin-bottom: 28px;
+            backdrop-filter: blur(10px);
+        }
+        .blog-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding-bottom: 18px;
+            margin-bottom: 24px;
+            border-bottom: 1px solid rgba(255,255,255,0.08);
+        }
+        .blog-badge {
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: #98a8f8;
+            background: rgba(102,126,234,0.15);
+            padding: 4px 12px;
+            border-radius: 20px;
+        }
+        .blog-intro {
+            font-size: 1.05rem;
+            line-height: 1.85;
+            color: var(--text-primary);
+            margin-bottom: 32px;
+            padding-bottom: 24px;
+            border-bottom: 1px dashed rgba(255,255,255,0.08);
+        }
+        .blog-intro p, .blog-section-body p, .blog-conclusion p {
+            margin-bottom: 16px;
+            line-height: 1.85;
+            word-break: keep-all;
+        }
+        .blog-intro p:last-child, .blog-section-body p:last-child, .blog-conclusion p:last-child {
+            margin-bottom: 0;
+        }
+        .blog-section {
+            margin-bottom: 36px;
+        }
+        .blog-section:last-of-type {
+            margin-bottom: 28px;
+        }
+        .blog-heading {
+            font-size: 1.28rem;
+            font-weight: 700;
+            color: #ffffff;
+            margin-bottom: 16px;
+            padding-left: 14px;
+            border-left: 4px solid #667eea;
+            line-height: 1.4;
+        }
+        .blog-section-body {
+            color: #d0d0e0;
+            font-size: 1rem;
+        }
+        .blog-capture {
+            margin: 16px 0 20px;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid var(--card-border);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+        }
+        .blog-capture img {
+            display: block;
+            width: 100%;
+            max-height: 460px;
+            object-fit: cover;
+        }
+        .blog-capture figcaption {
+            padding: 10px 14px;
+            font-size: 0.84rem;
+            color: var(--text-secondary);
+            background: rgba(0, 0, 0, 0.25);
+        }
+        .blog-quote {
+            margin: 18px 0 0;
+            padding: 16px 20px;
+            background: linear-gradient(135deg, rgba(102,126,234,0.12) 0%, rgba(118,75,162,0.12) 100%);
+            border-left: 3px solid #98a8f8;
+            border-radius: 0 12px 12px 0;
+            color: #e8e8f8;
+            font-size: 0.96rem;
+            font-weight: 500;
+            font-style: italic;
+            line-height: 1.65;
+        }
+        .blog-conclusion {
+            margin-top: 32px;
+            padding: 24px 26px;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 14px;
+            color: #dcdce8;
+            font-size: 1rem;
+        }
+        .blog-conclusion-title {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: #ff6b6b;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .recommendation-callout {
+            margin-top: 20px;
+            padding: 20px 24px;
+            background: linear-gradient(135deg, rgba(255,107,107,0.08) 0%, rgba(102,126,234,0.08) 100%);
+            border: 1px solid rgba(255,107,107,0.2);
+            border-radius: 14px;
+            color: var(--text-primary);
+            font-size: 0.96rem;
+            line-height: 1.7;
+        }
+        .recommendation-callout strong {
+            color: #ff6b6b;
+            display: block;
+            margin-bottom: 6px;
+            font-size: 0.9rem;
+        }
+
+        /* Buttons */
+        .btn-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 28px;
+        }
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 12px 24px;
+            border-radius: 12px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s;
+            cursor: pointer;
+            border: none;
+            font-family: inherit;
+        }
+        .btn-download {
+            background: var(--accent-gradient);
+            color: white;
+        }
+        .btn-download:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(102,126,234,0.4);
+        }
+        .btn-preview {
+            background: transparent;
+            color: var(--text-primary);
+            border: 1px solid var(--card-border);
+        }
+        .btn-preview:hover {
+            background: rgba(255,255,255,0.05);
+        }
+        .btn-preview.active {
+            background: rgba(102,126,234,0.15);
+            border-color: #667eea;
+            color: #98a8f8;
+        }
+
+        /* PPTX Preview Tabs */
+        .preview-tabs {
+            display: none;
+            margin-bottom: 28px;
+        }
+        .preview-tabs.show { display: block; }
+        .tab-header {
+            display: flex;
+            gap: 0;
+            margin-bottom: 0;
+        }
+        .tab-btn {
+            padding: 10px 20px;
+            background: var(--bg-secondary);
+            color: var(--text-secondary);
+            border: 1px solid var(--card-border);
+            border-bottom: none;
+            cursor: pointer;
+            font-family: inherit;
+            font-size: 0.85rem;
+            border-radius: 10px 10px 0 0;
+            transition: all 0.2s;
+        }
+        .tab-btn.active {
+            background: var(--bg-card);
+            color: var(--text-primary);
+        }
+        .tab-content {
+            border: 1px solid var(--card-border);
+            border-radius: 0 0 16px 16px;
+            overflow: hidden;
+        }
+        .tab-pane { display: none; }
+        .tab-pane.active { display: block; }
+
+        /* Office Viewer */
+        .office-viewer {
+            width: 100%; height: 560px; border: 0;
+            background: #111;
+        }
+
+        /* HTML Slide Preview */
+        .slide-preview {
+            background: #1a1a2e;
+            aspect-ratio: 16/9;
+            padding: 40px 50px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .slide-preview .sp-cat {
+            color: var(--accent-1);
+            font-size: 0.9rem;
+            font-weight: 700;
+            margin-bottom: 6px;
+        }
+        .slide-preview .sp-title {
+            color: white;
+            font-size: clamp(1.2rem, 3vw, 1.8rem);
+            font-weight: 800;
+            margin-bottom: 10px;
+        }
+        .slide-preview .sp-divider {
+            width: 60px; height: 3px;
+            background: #64b5f6;
+            border-radius: 2px;
+            margin-bottom: 14px;
+        }
+        .slide-preview .sp-overview {
+            color: #ccc;
+            font-size: 0.9rem;
+            margin-bottom: 16px;
+            line-height: 1.5;
+        }
+        .slide-preview .sp-point {
+            color: #eee;
+            font-size: 0.82rem;
+            margin-bottom: 6px;
+        }
+        .slide-preview .sp-footer {
+            position: absolute;
+            bottom: 16px; left: 50px;
+            color: #888;
+            font-size: 0.7rem;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 24px;
+            color: var(--text-secondary);
+            font-size: 0.85rem;
+            border-top: 1px solid var(--card-border);
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .container > * {
+            animation: fadeInUp 0.5s ease forwards;
+        }
+
+        @media (max-width: 768px) {
+            .container { padding: 24px 16px 40px; }
+            .slide-preview { padding: 20px 24px; }
+            .blog-article { padding: 24px 20px; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="topnav">
+        <a href="./index.html">← 갤러리로 돌아가기</a>
+    </nav>
+
+    <div class="container">
+        <div class="meta-bar">
+            <span class="category-badge">교육</span>
+            
+            <span class="keyword-tag">#AI</span>
+            
+            <span class="keyword-tag">#교육</span>
+            
+            <span class="keyword-tag">#평가</span>
+            
+            <span class="keyword-tag">#윤리</span>
+            
+            <span class="keyword-tag">#미래사회</span>
+            
+            <span class="keyword-tag">#인간성</span>
+            
+            <span class="meta-stat">👁️ 21,941</span>
+            <span class="meta-stat">❤️ 276</span>
+        </div>
+
+        <h1>AI 시대, 수능만으로는 부족해! 진짜 '인간성'을 평가하는 법</h1>
+
+        <!-- YouTube Player -->
+        <div class="video-wrapper">
+            <iframe src="https://www.youtube.com/embed/2-q44F5KhvA" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen></iframe>
+        </div>
+
+        <!-- Summary Section (3 Core Insights) -->
+        <div class="section">
+            <div class="section-title">⚡ 핵심 3줄 요약</div>
+            <p>이지영 교수는 AI 시대에 인간을 평가하는 방식과 교육의 본질에 대한 근본적인 질문을 던집니다. 과거의 정답 찾기식 교육에서 벗어나, 급변하는 사회에서 인간 고유의 가치를 지키고 행복을 재정의하는 교육의 필요성을 강조하며 AI 윤리, 감시, 선택의 문제 등을 깊이 있게 다룹니다.</p>
+            <ul class="points-list">
+                
+                <li>
+                    
+                        
+                        <span class="point-title">감시의 재림:</span> AI 시대 개인 정보 유출과 플랫폼의 무책임이 판옵티콘 사회를 재현하며 인간의 자기 규제를 강요하고, 데이터 활용의 윤리적 기준 마련이 시급하다.
+                    
+                </li>
+                
+                <li>
+                    
+                        
+                        <span class="point-title">인간성 학습의 딜레마:</span> 익명성 뒤에 숨어 폭력적이고 선정적인 데이터를 쏟아내는 인간의 모습이 AI에게 학습되면서, AI가 닮을 만한 가치 있는 인간성을 가르치고 있는지 성찰해야 한다.
+                    
+                </li>
+                
+                <li>
+                    
+                        
+                        <span class="point-title">윤리적 선택의 난제:</span> AI의 자율적 판단이 요구되는 시대에 인간조차 합의하기 어려운 윤리적 딜레마 속에서, 정답을 찾는 인재가 아닌 새로운 질문을 던지고 인간의 고유한 가치를 재정의하는 교육이 절실하다.
+                    
+                </li>
+                
+            </ul>
+            
+        </div>
+
+        
+        <!-- Detailed Blog Article Section -->
+        <article class="blog-article">
+            <div class="blog-header">
+                <div class="section-title" style="margin-bottom: 0;">📝 심층 정리 아티클</div>
+                <span class="blog-badge">AI 에디터 칼럼</span>
+            </div>
+
+            
+            <div class="blog-intro">
+                
+                <p>AI 시대, 수능 왜 봐요?"라는 제목에 이끌려 이지영 교수님의 특강을 보게 되었어요. 솔직히 요즘 교육에 대한 고민이 많았거든요. 우리 아이들이 살아갈 세상은 지금과는 너무 다를 텐데, 과연 지금처럼 '정답 찾기'에만 몰두하는 교육이 맞을까 하는 의문이 늘 있었죠.</p>
+                
+                <p>교수님은 강연 내내 '교육의 본질'과 '인간성'에 대한 질문을 끊임없이 던지시는데, 듣는 내내 고개를 끄덕일 수밖에 없었어요. 특히 '두 발로 얼마나 빨리 달리냐'가 아니라 '무엇이든 타고 얼마나 멀리 달리냐'로 인간을 평가하는 기준이 바뀌어야 한다는 제 생각과 너무 맞닿아 있어서 정말 인상 깊었습니다.</p>
+                
+            </div>
+            
+
+            
+            <div class="blog-section">
+                <h2 class="blog-heading">1. 내 과거의 기록이 미래의 발목을 잡는다면?</h2>
+                
+                <figure class="blog-capture">
+                    <img src="./captures/2-q44F5KhvA/section_1.jpg" alt="1. 내 과거의 기록이 미래의 발목을 잡는다면?" loading="lazy">
+                    <figcaption>🖼️ 1. 내 과거의 기록이 미래의 발목을 잡는다면? (07:57)</figcaption>
+                </figure>
+                
+                <div class="blog-section-body">
+                    
+                    <p>이지영 교수님의 '지식인 파묘 사건' 이야기는 정말 충격적이었어요. 20년 전 익명으로 썼던 글이 본인 동의 없이 공개되고, 그게 미담이든 아니든 개인의 삶에 영향을 미친다는 게 너무 무서웠죠. 이게 단순히 과거의 글에 대한 문제가 아니라, 지금 우리가 AI 챗봇에 솔직하게 털어놓는 개인 정보들이 미래에 어떻게 활용될지 모른다는 경고로 들렸어요.</p>
+                    
+                    <p>교수님은 벤담의 '판옵티콘'을 언급하며, AI 시대가 눈에 보이지 않는 감시 속에서 스스로를 규제해야 하는 사회가 될 수 있다고 말씀하셨는데, 정말 소름 돋더라고요. 편리함 뒤에 우리가 포기하는 소중한 가치들이 무엇인지 진지하게 고민해 봐야 할 때인 것 같습니다.</p>
+                    
+                </div>
+                
+                <blockquote class="blog-quote">
+                    “인공지능의 편리함과 더불어 과연 어떤 소중한 것들을 포기하고 있는 걸까요?”
+                </blockquote>
+                
+            </div>
+            
+            <div class="blog-section">
+                <h2 class="blog-heading">2. 익명성 뒤에 숨은 우리의 진짜 얼굴, AI가 배운다?</h2>
+                
+                <figure class="blog-capture">
+                    <img src="./captures/2-q44F5KhvA/section_2.jpg" alt="2. 익명성 뒤에 숨은 우리의 진짜 얼굴, AI가 배운다?" loading="lazy">
+                    <figcaption>🖼️ 2. 익명성 뒤에 숨은 우리의 진짜 얼굴, AI가 배운다? (22:42)</figcaption>
+                </figure>
+                
+                <div class="blog-section-body">
+                    
+                    <p>플라톤의 '기게스의 반지' 비유는 정말 통찰력 있었어요. 투명 인간이 된 양치기가 왕궁으로 쳐들어가 왕을 죽이고 왕비를 범한다는 이야기가, 익명성 뒤에 숨어 선정적이고 폭력적인 모습을 드러내는 우리의 현실과 너무 닮아 있어서 섬뜩했습니다. AI가 인간을 모방하여 학습하는데, 과연 우리가 보여주는 데이터가 '닮을 만한 가치 있는 도덕성'을 가진 인간의 모습일까요?</p>
+                    
+                    <p>솔직히 저도 익명 게시판에 글을 쓸 때면 평소보다 훨씬 과감해지거나 감정적으로 변할 때가 있었는데, 그런 데이터들이 AI에게 학습된다고 생각하니 아찔하더라고요. 미래 교육에서는 남들이 보이지 않는 곳에서도 도덕적으로 신중한 '신독'의 자세를 가르치는 매뉴얼이 필요하다는 교수님의 말씀이 마음에 깊이 남았습니다.</p>
+                    
+                </div>
+                
+                <blockquote class="blog-quote">
+                    “인공지능은 인간을 모방합니다. 그런데 우리는 과연 닮을 만한 가치가 있는 도덕성을 가진 인간을 인공지능에게 학습시키고 있습니까?”
+                </blockquote>
+                
+            </div>
+            
+            <div class="blog-section">
+                <h2 class="blog-heading">3. 나도 어려운데, AI에게 윤리적 판단을 맡긴다고?</h2>
+                
+                <figure class="blog-capture">
+                    <img src="./captures/2-q44F5KhvA/section_3.jpg" alt="3. 나도 어려운데, AI에게 윤리적 판단을 맡긴다고?" loading="lazy">
+                    <figcaption>🖼️ 3. 나도 어려운데, AI에게 윤리적 판단을 맡긴다고? (32:19)</figcaption>
+                </figure>
+                
+                <div class="blog-section-body">
+                    
+                    <p>트롤리 딜레마와 자율주행차의 윤리적 선택 문제는 정말 고민이 많아지는 부분이었어요. 운전자를 살릴 것인가, 다수의 보행자를 살릴 것인가? 기업의 매출과 윤리적 가치 사이에서 어떤 선택을 해야 하는지, 인간조차 합의하기 어려운 문제인데 AI에게 초기값 세팅을 맡겨야 한다니! 솔직히 저는 어떤 선택도 쉽게 할 수 없을 것 같더라고요.</p>
+                    
+                    <p>이 대목에서 '두 발로 얼마나 빨리 달리냐'는 식의 단순한 평가 기준으로는 절대 해결할 수 없는 문제들이 AI 시대에 쏟아져 나올 거라는 확신이 들었어요. 정답을 찾는 능력이 아니라, 복잡한 윤리적 상황에서 새로운 질문을 던지고 인간의 가치를 지켜낼 수 있는 인재가 절실하다는 교수님의 말씀에 크게 공감했습니다.</p>
+                    
+                </div>
+                
+                <blockquote class="blog-quote">
+                    “우리조차도 윤리적 선택에 있어서는 만만치 않은 세상 속에서 우리는 인공지능에게 너무 많은 것을 맡기는 시대를 지금 맞이하고 있습니다.”
+                </blockquote>
+                
+            </div>
+            
+            <div class="blog-section">
+                <h2 class="blog-heading">4. 일자리가 없어도 행복할 수 있는 법을 가르쳐야 할까?</h2>
+                
+                <figure class="blog-capture">
+                    <img src="./captures/2-q44F5KhvA/section_4.jpg" alt="4. 일자리가 없어도 행복할 수 있는 법을 가르쳐야 할까?" loading="lazy">
+                    <figcaption>🖼️ 4. 일자리가 없어도 행복할 수 있는 법을 가르쳐야 할까? (39:06)</figcaption>
+                </figure>
+                
+                <div class="blog-section-body">
+                    
+                    <p>하사비스가 말한 '노동의 소멸'은 이미 현실이 되어가고 있잖아요. 교수님은 여기서 중요한 질문을 던지셨어요. AI에 대체되지 않을 상위 10%를 위한 교육을 할 것인가, 아니면 일자리를 잃고 방황할 90%의 사람들이 '어떻게 하루를 더 행복하게 살아낼 수 있을까'를 가르칠 것인가? 솔직히 충격적이었어요. 늘 '열심히 노력해서 성공해야 한다'는 주입식 교육을 받아온 저로서는 후자의 질문이 너무나 신선하게 다가왔거든요.</p>
+                    
+                    <p>로버트 노직의 '경험 기계' 실험 결과도 정말 흥미로웠습니다. 1970년대에는 80% 이상의 하버드 학생들이 현실을 선택했지만, 지금은 명문대생들조차 도파민 넘치는 쇼츠에 빠지는 삶을 선택한다는 이야기에 씁쓸했어요. '무엇이든 타고 얼마나 멀리 달리냐'는 것은 결국 '어떤 가치를 추구하며 행복을 찾아갈 것인가'의 문제와 연결된다는 생각이 들었습니다.</p>
+                    
+                </div>
+                
+                <blockquote class="blog-quote">
+                    “대다수가 일자를 잃고 방황하고 우울과 목표 상실에 표류할 때 우리는 과연 무엇을 행복으로 다시 재정의해 줄 것인가?”
+                </blockquote>
+                
+            </div>
+            
+
+            
+            <div class="blog-conclusion">
+                <div class="blog-conclusion-title">💡 마무리 및 시사점</div>
+                
+                <p>이지영 교수님의 강연을 들으며 AI 시대의 교육과 평가에 대해 정말 많은 생각을 하게 되었어요. 단순히 지식을 암기하고 정답을 맞히는 능력은 이제 AI가 훨씬 잘하는 시대가 되었죠. 그렇다면 인간만이 할 수 있는 '새로운 질문을 던지는 능력', '윤리적 판단을 내리는 능력', 그리고 '행복을 재정의하고 삶의 의미를 찾아가는 능력'이 훨씬 중요해질 거라는 확신이 들었습니다.</p>
+                
+                <p>저 역시 제 삶과 일에서 '두 발로 얼마나 빨리 달리냐'는 과거의 기준에 갇혀 있었던 건 아닌지 돌아보게 되었어요. 앞으로는 '무엇이든 타고 얼마나 멀리 달리냐', 즉 AI라는 도구를 활용해 어떤 가치를 창출하고 어떤 의미 있는 질문을 던질 것인가에 집중하며 살아가야겠다고 다짐해 봅니다.</p>
+                
+            </div>
+            
+
+            
+            <div class="recommendation-callout">
+                <strong>🎯 이 영상을 추천하는 이유</strong>
+                AI 시대에 우리 아이들을 어떻게 키워야 할지, 우리의 교육 시스템은 어떻게 변해야 할지 고민하는 분들이라면 꼭 봐야 할 영상이에요. 딱딱한 이론이 아니라 실제 사례와 깊이 있는 질문들을 통해 AI가 가져올 미래와 그 속에서 인간이 지켜야 할 가치에 대해 진지하게 생각해 볼 수 있을 겁니다. 특히 '인간을 평가하는 기준'에 대한 저의 핵심 생각과도 맞닿아 있어 더욱 추천합니다.
+            </div>
+            
+        </article>
+        
+
+        <!-- PPTX Actions -->
+        <div class="section-title" style="margin-bottom: 16px;">📊 요약 자료 (PPTX)</div>
+        <div class="btn-row">
+            <a href="./ai-era-education-evaluation.pptx" class="btn btn-download" download>⬇️ PPTX 다운로드</a>
+            <button class="btn btn-preview active" id="togglePreview" onclick="togglePreview()">🙈 미리보기 닫기</button>
+        </div>
+
+        <!-- PPTX Preview -->
+        <div class="preview-tabs show" id="previewSection">
+            <div class="tab-header">
+                <button class="tab-btn active" onclick="switchTab('html')">HTML 프리뷰</button>
+                <button class="tab-btn" onclick="switchTab('office')">Office Online 뷰어</button>
+            </div>
+            <div class="tab-content">
+                <!-- HTML Rendered Slide -->
+                <div class="tab-pane active" id="tab-html">
+                    <div class="carousel-wrapper" style="position: relative; overflow: hidden; width: 100%;">
+                        
+                        <!-- Slide 1: Cover & Overview -->
+                        <div class="slide-item active-slide" id="slide-page-1">
+                            <div class="slide-preview" style="min-height: 380px; display: flex; flex-direction: column;">
+                                <div class="sp-cat" style="font-size: 1.15rem; font-weight: 700;">[ 교육 ]</div>
+                                <div class="sp-title" style="font-size: clamp(1.8rem, 4.5vw, 2.8rem); font-weight: 800; line-height: 1.3; color: #fff; margin-top: 10px;">AI 시대, 수능만으로는 부족해! 진짜 '인간성'을 평가하는 법</div>
+                                <div class="sp-divider" style="background: #667eea; width: 100px; height: 4px; margin: 20px 0;"></div>
+                                <div class="sp-overview" style="font-size: 1.35rem; line-height: 1.8; color: var(--text-secondary);">이지영 교수는 AI 시대에 인간을 평가하는 방식과 교육의 본질에 대한 근본적인 질문을 던집니다. 과거의 정답 찾기식 교육에서 벗어나, 급변하는 사회에서 인간 고유의 가치를 지키고 행복을 재정의하는 교육의 필요성을 강조하며 AI 윤리, 감시, 선택의 문제 등을 깊이 있게 다룹니다.</div>
+                                <div class="sp-footer" style="margin-top: auto; font-size: 0.8rem; color: #888;">Slide 1 / 5 (Cover)</div>
+                            </div>
+                        </div>
+
+                        <!-- Slides 2, 3, 4: Insights -->
+                        
+                        <div class="slide-item" id="slide-page-2" style="display: none;">
+                            <div class="slide-preview" style="min-height: 380px; display: flex; flex-direction: column;">
+                                <div class="sp-cat" style="color: #667eea; font-weight: bold; font-size: 0.9rem; margin-bottom: 8px;">CORE INSIGHT 01 / 03</div>
+                                
+                                
+                                    
+                                    <div class="sp-title" style="font-size: clamp(1.3rem, 3vw, 1.8rem); font-weight: 800; color: #fff; margin-bottom: 16px; line-height: 1.3;">감시의 재림</div>
+                                    <div class="sp-divider" style="background: rgba(255,255,255,0.06); width: 100%; height: 1px; margin-bottom: 20px;"></div>
+                                    <div class="sp-overview" style="font-size: 1.15rem; line-height: 1.7; color: var(--text-secondary);">AI 시대 개인 정보 유출과 플랫폼의 무책임이 판옵티콘 사회를 재현하며 인간의 자기 규제를 강요하고, 데이터 활용의 윤리적 기준 마련이 시급하다.</div>
+                                
+                                
+                                <div class="sp-footer" style="margin-top: auto; font-size: 0.8rem; color: #888;">Slide 2 / 5</div>
+                            </div>
+                        </div>
+                        
+                        <div class="slide-item" id="slide-page-3" style="display: none;">
+                            <div class="slide-preview" style="min-height: 380px; display: flex; flex-direction: column;">
+                                <div class="sp-cat" style="color: #667eea; font-weight: bold; font-size: 0.9rem; margin-bottom: 8px;">CORE INSIGHT 02 / 03</div>
+                                
+                                
+                                    
+                                    <div class="sp-title" style="font-size: clamp(1.3rem, 3vw, 1.8rem); font-weight: 800; color: #fff; margin-bottom: 16px; line-height: 1.3;">인간성 학습의 딜레마</div>
+                                    <div class="sp-divider" style="background: rgba(255,255,255,0.06); width: 100%; height: 1px; margin-bottom: 20px;"></div>
+                                    <div class="sp-overview" style="font-size: 1.15rem; line-height: 1.7; color: var(--text-secondary);">익명성 뒤에 숨어 폭력적이고 선정적인 데이터를 쏟아내는 인간의 모습이 AI에게 학습되면서, AI가 닮을 만한 가치 있는 인간성을 가르치고 있는지 성찰해야 한다.</div>
+                                
+                                
+                                <div class="sp-footer" style="margin-top: auto; font-size: 0.8rem; color: #888;">Slide 3 / 5</div>
+                            </div>
+                        </div>
+                        
+                        <div class="slide-item" id="slide-page-4" style="display: none;">
+                            <div class="slide-preview" style="min-height: 380px; display: flex; flex-direction: column;">
+                                <div class="sp-cat" style="color: #667eea; font-weight: bold; font-size: 0.9rem; margin-bottom: 8px;">CORE INSIGHT 03 / 03</div>
+                                
+                                
+                                    
+                                    <div class="sp-title" style="font-size: clamp(1.3rem, 3vw, 1.8rem); font-weight: 800; color: #fff; margin-bottom: 16px; line-height: 1.3;">윤리적 선택의 난제</div>
+                                    <div class="sp-divider" style="background: rgba(255,255,255,0.06); width: 100%; height: 1px; margin-bottom: 20px;"></div>
+                                    <div class="sp-overview" style="font-size: 1.15rem; line-height: 1.7; color: var(--text-secondary);">AI의 자율적 판단이 요구되는 시대에 인간조차 합의하기 어려운 윤리적 딜레마 속에서, 정답을 찾는 인재가 아닌 새로운 질문을 던지고 인간의 고유한 가치를 재정의하는 교육이 절실하다.</div>
+                                
+                                
+                                <div class="sp-footer" style="margin-top: auto; font-size: 0.8rem; color: #888;">Slide 4 / 5</div>
+                            </div>
+                        </div>
+                        
+
+                        <!-- Slide 5: Outro & Recommendation -->
+                        <div class="slide-item" id="slide-page-5" style="display: none;">
+                            <div class="slide-preview" style="min-height: 380px; display: flex; flex-direction: column;">
+                                <div class="sp-cat" style="color: #ff6b6b; font-weight: bold; font-size: 0.9rem; margin-bottom: 12px;">🎯 AI 추천사 및 시청 가치</div>
+                                <div class="sp-overview" style="font-size: 1.15rem; line-height: 1.6; color: var(--text-primary); font-style: italic; background: rgba(255,255,255,0.02); padding: 20px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.05); margin-bottom: 20px;">
+                                    "AI 시대에 우리 아이들을 어떻게 키워야 할지, 우리의 교육 시스템은 어떻게 변해야 할지 고민하는 분들이라면 꼭 봐야 할 영상이에요. 딱딱한 이론이 아니라 실제 사례와 깊이 있는 질문들을 통해 AI가 가져올 미래와 그 속에서 인간이 지켜야 할 가치에 대해 진지하게 생각해 볼 수 있을 겁니다. 특히 '인간을 평가하는 기준'에 대한 저의 핵심 생각과도 맞닿아 있어 더욱 추천합니다."
+                                </div>
+                                <div class="sp-footer" style="margin-top: auto; font-size: 0.8rem; color: #888;">
+                                    Keywords: AI, 교육, 평가, 윤리, 미래사회, 인간성 | 🔗 https://youtu.be/2-q44F5KhvA | Slide 5 / 5
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Slide Controller buttons -->
+                    <div class="slide-controls" style="display: flex; align-items: center; justify-content: space-between; margin-top: 16px; padding: 0 10px;">
+                        <button class="btn btn-preview" onclick="prevSlide()" id="btn-prev-slide" style="padding: 8px 16px; font-size: 0.9rem; margin: 0; min-width: 80px;">◀ 이전</button>
+                        <span id="slide-indicator" style="font-size: 0.95rem; font-weight: 600; color: var(--text-secondary);">1 / 5</span>
+                        <button class="btn btn-preview" onclick="nextSlide()" id="btn-next-slide" style="padding: 8px 16px; font-size: 0.9rem; margin: 0; min-width: 80px;">다음 ▶</button>
+                    </div>
+
+                    <!-- Inline Slider JS -->
+                    <script>
+                        let currentSlideIndex = 1;
+                        const totalSlides = 5;
+
+                        function updateSlideUI() {
+                            // 모든 슬라이드 숨기기
+                            for (let i = 1; i <= totalSlides; i++) {
+                                const slide = document.getElementById('slide-page-' + i);
+                                if (slide) {
+                                    if (i === currentSlideIndex) {
+                                        slide.style.display = 'block';
+                                    } else {
+                                        slide.style.display = 'none';
+                                    }
+                                }
+                            }
+                            // 인디케이터 업데이트
+                            document.getElementById('slide-indicator').textContent = currentSlideIndex + ' / ' + totalSlides;
+                            
+                            // 버튼 비활성화 및 불투명도 조절
+                            const btnPrev = document.getElementById('btn-prev-slide');
+                            const btnNext = document.getElementById('btn-next-slide');
+                            
+                            btnPrev.disabled = (currentSlideIndex === 1);
+                            btnNext.disabled = (currentSlideIndex === totalSlides);
+                            
+                            btnPrev.style.opacity = (currentSlideIndex === 1) ? '0.4' : '1';
+                            btnNext.style.opacity = (currentSlideIndex === totalSlides) ? '0.4' : '1';
+                            btnPrev.style.cursor = (currentSlideIndex === 1) ? 'not-allowed' : 'pointer';
+                            btnNext.style.cursor = (currentSlideIndex === totalSlides) ? 'not-allowed' : 'pointer';
+                        }
+
+                        function nextSlide() {
+                            if (currentSlideIndex < totalSlides) {
+                                currentSlideIndex++;
+                                updateSlideUI();
+                            }
+                        }
+
+                        function prevSlide() {
+                            if (currentSlideIndex > 1) {
+                                currentSlideIndex--;
+                                updateSlideUI();
+                            }
+                        }
+
+                        // DOM 로드 완료 후 실행
+                        document.addEventListener("DOMContentLoaded", function() {
+                            updateSlideUI();
+                        });
+                    </script>
+                </div>
+                <!-- Office Online Viewer -->
+                <div class="tab-pane" id="tab-office">
+                    <iframe class="office-viewer" 
+                            src="https://view.officeapps.live.com/op/embed.aspx?src=https%3A//meesokim.github.io/my-youtube-gallary/ai-era-education-evaluation.pptx"
+                            loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Comments Section (Utterances) -->
+        
+        <div class="section-title" style="margin-top: 40px; margin-bottom: 16px;">💬 댓글 및 의견</div>
+        <div class="section" style="padding: 20px; background: rgba(30, 30, 50, 0.4); border-radius: 16px; border: 1px solid var(--card-border);">
+            <script src="https://utteranc.es/client.js"
+                    repo="meesokim/my-youtube-gallary"
+                    issue-number="95"
+                    theme="github-dark"
+                    crossorigin="anonymous"
+                    async>
+            </script>
+        </div>
+        
+    </div>
+
+    <footer class="footer">
+        Powered by Gemini AI · <a href="./index.html" style="color:#667eea;text-decoration:none;">갤러리로 돌아가기</a>
+    </footer>
+
+    <script>
+    function togglePreview() {
+        const section = document.getElementById('previewSection');
+        const btn = document.getElementById('togglePreview');
+        const isVisible = section.classList.toggle('show');
+        btn.classList.toggle('active', isVisible);
+        btn.textContent = isVisible ? '🙈 미리보기 닫기' : '👁️ 슬라이드 미리보기';
+    }
+
+    function switchTab(tabName) {
+        document.querySelectorAll('.tab-pane').forEach(p => p.classList.remove('active'));
+        document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+        document.getElementById('tab-' + tabName).classList.add('active');
+        event.target.classList.add('active');
+    }
+    </script>
+</body>
+</html>
