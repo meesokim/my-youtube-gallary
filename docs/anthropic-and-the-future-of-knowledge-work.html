@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="앤트로픽을 비롯한 프런티어 AI 모델이 의사, 변호사, 회계사 등 고도의 전문직 영역까지 빠르게 파고들며 지식노동의 패러다임을 송두리째 바꾸고 있습니다. 단순한 업무 자동화를 넘어 비즈니스 모델과 가치 창출 방식 자체가 재정의되는 거대한 전환기를 맞아, 우리는 AI를 ">
+    <title>앤트로픽의 지식노동 도장깨기, 우리 일과 비즈니스의 판도가 완전히 뒤집히고 있습니다 - 영상 요약</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --bg-primary: #0f0f1a;
+            --bg-secondary: #1a1a2e;
+            --bg-card: rgba(30, 30, 50, 0.8);
+            --text-primary: #e8e8f0;
+            --text-secondary: #a0a0b8;
+            --accent-1: #ff6b6b;
+            --accent-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --card-border: rgba(255,255,255,0.06);
+        }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.7;
+        }
+
+        /* Top Nav */
+        .topnav {
+            padding: 16px 24px;
+            border-bottom: 1px solid var(--card-border);
+            background: rgba(15,15,26,0.9);
+            backdrop-filter: blur(12px);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .topnav a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: color 0.2s;
+        }
+        .topnav a:hover { color: var(--text-primary); }
+
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 40px 20px 60px;
+        }
+
+        /* Meta Info */
+        .meta-bar {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+        .category-badge {
+            background: linear-gradient(135deg, #ff6b6b, #ee5a24);
+            color: white;
+            font-size: 0.8rem;
+            font-weight: 600;
+            padding: 4px 14px;
+            border-radius: 8px;
+        }
+        .keyword-tag {
+            background: rgba(102,126,234,0.15);
+            color: #98a8f8;
+            padding: 3px 10px;
+            border-radius: 20px;
+            font-size: 0.78rem;
+        }
+        .meta-stat {
+            background: rgba(255, 255, 255, 0.05);
+            color: var(--text-secondary);
+            padding: 3px 12px;
+            border-radius: 20px;
+            font-size: 0.78rem;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            border: 1px solid rgba(255, 255, 255, 0.03);
+        }
+
+        h1 {
+            font-size: clamp(1.6rem, 4vw, 2.4rem);
+            font-weight: 800;
+            line-height: 1.3;
+            margin-bottom: 28px;
+            letter-spacing: -0.02em;
+        }
+
+        /* Video Player */
+        .video-wrapper {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            border-radius: 16px;
+            margin-bottom: 36px;
+            box-shadow: 0 12px 40px rgba(0,0,0,0.4);
+        }
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            border: 0;
+            border-radius: 16px;
+        }
+
+        /* Section */
+        .section {
+            background: var(--bg-card);
+            border: 1px solid var(--card-border);
+            border-radius: 16px;
+            padding: 28px;
+            margin-bottom: 28px;
+            backdrop-filter: blur(10px);
+        }
+        .section-title {
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .section p {
+            color: var(--text-secondary);
+            font-size: 1rem;
+            margin-bottom: 16px;
+        }
+        .points-list {
+            list-style: none;
+            padding: 0;
+        }
+        .points-list li {
+            position: relative;
+            padding: 12px 0 12px 28px;
+            border-bottom: 1px solid rgba(255,255,255,0.04);
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+        }
+        .points-list li:last-child { border-bottom: none; }
+        .points-list li::before {
+            content: '▸';
+            position: absolute;
+            left: 0;
+            color: #667eea;
+            font-weight: bold;
+        }
+        .point-title {
+            color: var(--text-primary);
+            font-weight: 700;
+        }
+
+        /* Blog Article Section */
+        .blog-article {
+            background: var(--bg-card);
+            border: 1px solid var(--card-border);
+            border-radius: 16px;
+            padding: 36px 32px;
+            margin-bottom: 28px;
+            backdrop-filter: blur(10px);
+        }
+        .blog-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding-bottom: 18px;
+            margin-bottom: 24px;
+            border-bottom: 1px solid rgba(255,255,255,0.08);
+        }
+        .blog-badge {
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: #98a8f8;
+            background: rgba(102,126,234,0.15);
+            padding: 4px 12px;
+            border-radius: 20px;
+        }
+        .blog-intro {
+            font-size: 1.05rem;
+            line-height: 1.85;
+            color: var(--text-primary);
+            margin-bottom: 32px;
+            padding-bottom: 24px;
+            border-bottom: 1px dashed rgba(255,255,255,0.08);
+        }
+        .blog-intro p, .blog-section-body p, .blog-conclusion p {
+            margin-bottom: 16px;
+            line-height: 1.85;
+            word-break: keep-all;
+        }
+        .blog-intro p:last-child, .blog-section-body p:last-child, .blog-conclusion p:last-child {
+            margin-bottom: 0;
+        }
+        .blog-section {
+            margin-bottom: 36px;
+        }
+        .blog-section:last-of-type {
+            margin-bottom: 28px;
+        }
+        .blog-heading {
+            font-size: 1.28rem;
+            font-weight: 700;
+            color: #ffffff;
+            margin-bottom: 16px;
+            padding-left: 14px;
+            border-left: 4px solid #667eea;
+            line-height: 1.4;
+        }
+        .blog-section-body {
+            color: #d0d0e0;
+            font-size: 1rem;
+        }
+        .blog-capture {
+            margin: 16px 0 20px;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid var(--card-border);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+        }
+        .blog-capture img {
+            display: block;
+            width: 100%;
+            max-height: 460px;
+            object-fit: cover;
+        }
+        .blog-capture figcaption {
+            padding: 10px 14px;
+            font-size: 0.84rem;
+            color: var(--text-secondary);
+            background: rgba(0, 0, 0, 0.25);
+        }
+        .blog-quote {
+            margin: 18px 0 0;
+            padding: 16px 20px;
+            background: linear-gradient(135deg, rgba(102,126,234,0.12) 0%, rgba(118,75,162,0.12) 100%);
+            border-left: 3px solid #98a8f8;
+            border-radius: 0 12px 12px 0;
+            color: #e8e8f8;
+            font-size: 0.96rem;
+            font-weight: 500;
+            font-style: italic;
+            line-height: 1.65;
+        }
+        .blog-conclusion {
+            margin-top: 32px;
+            padding: 24px 26px;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 14px;
+            color: #dcdce8;
+            font-size: 1rem;
+        }
+        .blog-conclusion-title {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: #ff6b6b;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .recommendation-callout {
+            margin-top: 20px;
+            padding: 20px 24px;
+            background: linear-gradient(135deg, rgba(255,107,107,0.08) 0%, rgba(102,126,234,0.08) 100%);
+            border: 1px solid rgba(255,107,107,0.2);
+            border-radius: 14px;
+            color: var(--text-primary);
+            font-size: 0.96rem;
+            line-height: 1.7;
+        }
+        .recommendation-callout strong {
+            color: #ff6b6b;
+            display: block;
+            margin-bottom: 6px;
+            font-size: 0.9rem;
+        }
+
+        /* Buttons */
+        .btn-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 28px;
+        }
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 12px 24px;
+            border-radius: 12px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s;
+            cursor: pointer;
+            border: none;
+            font-family: inherit;
+        }
+        .btn-download {
+            background: var(--accent-gradient);
+            color: white;
+        }
+        .btn-download:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(102,126,234,0.4);
+        }
+        .btn-preview {
+            background: transparent;
+            color: var(--text-primary);
+            border: 1px solid var(--card-border);
+        }
+        .btn-preview:hover {
+            background: rgba(255,255,255,0.05);
+        }
+        .btn-preview.active {
+            background: rgba(102,126,234,0.15);
+            border-color: #667eea;
+            color: #98a8f8;
+        }
+
+        /* PPTX Preview Tabs */
+        .preview-tabs {
+            display: none;
+            margin-bottom: 28px;
+        }
+        .preview-tabs.show { display: block; }
+        .tab-header {
+            display: flex;
+            gap: 0;
+            margin-bottom: 0;
+        }
+        .tab-btn {
+            padding: 10px 20px;
+            background: var(--bg-secondary);
+            color: var(--text-secondary);
+            border: 1px solid var(--card-border);
+            border-bottom: none;
+            cursor: pointer;
+            font-family: inherit;
+            font-size: 0.85rem;
+            border-radius: 10px 10px 0 0;
+            transition: all 0.2s;
+        }
+        .tab-btn.active {
+            background: var(--bg-card);
+            color: var(--text-primary);
+        }
+        .tab-content {
+            border: 1px solid var(--card-border);
+            border-radius: 0 0 16px 16px;
+            overflow: hidden;
+        }
+        .tab-pane { display: none; }
+        .tab-pane.active { display: block; }
+
+        /* Office Viewer */
+        .office-viewer {
+            width: 100%; height: 560px; border: 0;
+            background: #111;
+        }
+
+        /* HTML Slide Preview */
+        .slide-preview {
+            background: #1a1a2e;
+            aspect-ratio: 16/9;
+            padding: 40px 50px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .slide-preview .sp-cat {
+            color: var(--accent-1);
+            font-size: 0.9rem;
+            font-weight: 700;
+            margin-bottom: 6px;
+        }
+        .slide-preview .sp-title {
+            color: white;
+            font-size: clamp(1.2rem, 3vw, 1.8rem);
+            font-weight: 800;
+            margin-bottom: 10px;
+        }
+        .slide-preview .sp-divider {
+            width: 60px; height: 3px;
+            background: #64b5f6;
+            border-radius: 2px;
+            margin-bottom: 14px;
+        }
+        .slide-preview .sp-overview {
+            color: #ccc;
+            font-size: 0.9rem;
+            margin-bottom: 16px;
+            line-height: 1.5;
+        }
+        .slide-preview .sp-point {
+            color: #eee;
+            font-size: 0.82rem;
+            margin-bottom: 6px;
+        }
+        .slide-preview .sp-footer {
+            position: absolute;
+            bottom: 16px; left: 50px;
+            color: #888;
+            font-size: 0.7rem;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 24px;
+            color: var(--text-secondary);
+            font-size: 0.85rem;
+            border-top: 1px solid var(--card-border);
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .container > * {
+            animation: fadeInUp 0.5s ease forwards;
+        }
+
+        @media (max-width: 768px) {
+            .container { padding: 24px 16px 40px; }
+            .slide-preview { padding: 20px 24px; }
+            .blog-article { padding: 24px 20px; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="topnav">
+        <a href="./index.html">← 갤러리로 돌아가기</a>
+    </nav>
+
+    <div class="container">
+        <div class="meta-bar">
+            <span class="category-badge">비즈니스</span>
+            
+            <span class="keyword-tag">#AI에이전트</span>
+            
+            <span class="keyword-tag">#앤트로픽</span>
+            
+            <span class="keyword-tag">#지식노동</span>
+            
+            <span class="keyword-tag">#바이브코딩</span>
+            
+            <span class="keyword-tag">#비즈니스모델</span>
+            
+            <span class="keyword-tag">#생산성혁신</span>
+            
+            <span class="meta-stat">👁️ 114,803</span>
+            <span class="meta-stat">❤️ 852</span>
+        </div>
+
+        <h1>앤트로픽의 지식노동 도장깨기, 우리 일과 비즈니스의 판도가 완전히 뒤집히고 있습니다</h1>
+
+        <!-- YouTube Player -->
+        <div class="video-wrapper">
+            <iframe src="https://www.youtube.com/embed/X0cWKSO9bsk" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen></iframe>
+        </div>
+
+        <!-- Summary Section (3 Core Insights) -->
+        <div class="section">
+            <div class="section-title">⚡ 핵심 3줄 요약</div>
+            <p>앤트로픽을 비롯한 프런티어 AI 모델이 의사, 변호사, 회계사 등 고도의 전문직 영역까지 빠르게 파고들며 지식노동의 패러다임을 송두리째 바꾸고 있습니다. 단순한 업무 자동화를 넘어 비즈니스 모델과 가치 창출 방식 자체가 재정의되는 거대한 전환기를 맞아, 우리는 AI를 활용해 새로운 기회를 포착하는 '가치 포획' 능력을 길러야 합니다.</p>
+            <ul class="points-list">
+                
+                <li>
+                    
+                        
+                        <span class="point-title">지식노동의 파괴와 에이전트의 진화:</span> 클로드와 오픈AI 등 최신 AI 에이전트가 법률, 재무, 세무 등 전문 지식 영역까지 파고들며 대표와 전문가의 생산성을 수십 배로 폭발시키고 있습니다.
+                    
+                </li>
+                
+                <li>
+                    
+                        
+                        <span class="point-title">소프트웨어에서 앱과 웹으로의 전환:</span> 고비용의 전통적 소프트웨어나 복잡한 코딩 없이도 누구나 자신만의 맞춤형 도구를 뚝딱 만들어 쓰는 바이브 코딩 시대가 열렸습니다.
+                    
+                </li>
+                
+                <li>
+                    
+                        
+                        <span class="point-title">보편적 지식 접근권과 새로운 번영:</span> 한글 창제나 유튜브 등장처럼 AI가 전문가들의 전유물이던 고급 지식을 대중화시키면서 사회 전체의 저변을 넓히고 새로운 비즈니스 모델을 낳고 있습니다.
+                    
+                </li>
+                
+            </ul>
+            
+        </div>
+
+        
+        <!-- Detailed Blog Article Section -->
+        <article class="blog-article">
+            <div class="blog-header">
+                <div class="section-title" style="margin-bottom: 0;">📝 심층 정리 아티클</div>
+                <span class="blog-badge">AI 에디터 칼럼</span>
+            </div>
+
+            
+            <div class="blog-intro">
+                
+                <p>요즘 유튜브나 뉴스 볼 때마다 AI가 얼마나 발전했는지 정말 정신을 못 차리겠더라고요. 특히 의사, 변호사, 회계사 같은 전문직 영역까지 AI가 하나씩 도장 깨기를 하고 있다는 강정수 박사님의 이야기를 들으면서, 솔직히 제 자리를 돌아보며 묘한 긴장감과 충격을 받았습니다.</p>
+                
+                <p>단순히 신기하다는 수준을 넘어 지식노동의 판도가 완전히 바뀌고 있다는 생각이 들어서, 영상을 몇 번이나 돌려보며 과연 앞으로 우리의 일과 비즈니스는 어떻게 흘러갈지 깊이 고민해보게 되었어요.</p>
+                
+            </div>
+            
+
+            
+            <div class="blog-section">
+                <h2 class="blog-heading">1. 엑셀 대신 웹사이트로 회의를 뒤집다: 에이전트가 가져온 압도적 생산성</h2>
+                
+                <figure class="blog-capture">
+                    <img src="./captures/X0cWKSO9bsk/section_1.jpg" alt="1. 엑셀 대신 웹사이트로 회의를 뒤집다: 에이전트가 가져온 압도적 생산성" loading="lazy">
+                    <figcaption>🖼️ 1. 엑셀 대신 웹사이트로 회의를 뒤집다: 에이전트가 가져온 압도적 생산성 (02:18)</figcaption>
+                </figure>
+                
+                <div class="blog-section-body">
+                    
+                    <p>강 대표님이 국회 회의에 갈 때 종이 서류나 PPT 대신 재산세와 종부세를 시뮬레이션할 수 있는 웹사이트를 즉석에서 만들어 갔다는 대목에서 진짜 뒤통수를 맞은 것 같았어요. 옛날에는 소프트웨어를 만들려면 엄청난 자본과 개발자가 필요했지만, 이제는 클로드 같은 AI와 함께라면 누구나 자기 업무에 딱 맞는 앱이나 웹을 뚝딱 만들어 쓰는 시대가 된 거죠.</p>
+                    
+                    <p>실제로 화성에서 종이컵 공장을 운영하는 지인의 회사에 엑셀 데이터와 오픈AI, 클라우드를 붙여 밤새워 일하는 AI 비서를 만들었다는 이야기를 들으면서 솔직히 감탄을 금할 수 없었어요. 인재를 구하기 힘든 중소기업이나 소상공인들에게 AI 에이전트는 단순한 업무 보조가 아니라 대표의 분신이 되어 사업을 살리는 구원투수가 되고 있더라고요.</p>
+                    
+                    <p>개인적으로는 '내가 할 수 있는 일'의 정의 자체가 완전히 달라졌다는 점이 가장 크게 와닿았어요. 직원을 뽑아 조직을 키우는 방식이 아니라, AI 에이전트를 통해 내 생산성을 100배, 1,000배로 증폭시키는 새로운 일의 문법이 이미 시작되었습니다.</p>
+                    
+                </div>
+                
+                <blockquote class="blog-quote">
+                    “이제는 대표가 여러 명의 직원을 두는 게 아니라, 앱과 에이전트를 통해 나 자신이 수천 명으로 멀티 카피되는 시대로 접어들었습니다.”
+                </blockquote>
+                
+            </div>
+            
+            <div class="blog-section">
+                <h2 class="blog-heading">2. 변호사·회계사 시장의 붕괴? 오히려 지식의 장벽이 무너지는 보편화의 축제</h2>
+                
+                <figure class="blog-capture">
+                    <img src="./captures/X0cWKSO9bsk/section_2.jpg" alt="2. 변호사·회계사 시장의 붕괴? 오히려 지식의 장벽이 무너지는 보편화의 축제" loading="lazy">
+                    <figcaption>🖼️ 2. 변호사·회계사 시장의 붕괴? 오히려 지식의 장벽이 무너지는 보편화의 축제 (14:01)</figcaption>
+                </figure>
+                
+                <div class="blog-section-body">
+                    
+                    <p>앤트로픽이 리갈 클로드나 개인용 재무·파이낸스 에이전트를 내놓으면서 기존 전문가 집단의 헤게모니가 흔들리고 있어요. 어떤 이들은 일자리가 사라진다고 걱정하지만, 영상에서는 이를 조선 시대의 '한글 창제'에 비유하더라고요. 양반들만 알던 한자에 대한 접근권을 한글이 풀어주었듯이, AI가 전문 지식을 대중화시키면서 사회 전체의 저변을 엄청나게 넓혀준다는 해석이었죠.</p>
+                    
+                    <p>실제로 과거 알파고 이후 바둑계의 저변이 전 세계로 넓어졌던 것처럼, 변호사나 세무사 같은 전문 서비스를 누구나 저렴하게 누릴 수 있는 '마이 로이어' 시대가 오면 법률 및 재무 시장 자체는 훨씬 더 커질 수밖에 없습니다.</p>
+                    
+                    <p>대치동 교육 권력이 무너지거나 혜택받지 못한 지역의 친구들에게 새로운 기회가 열릴 수 있다는 대목에서는 묘한 카타르시스까지 느껴졌어요. 기득권의 성벽이 무너진다는 것은 누군가에게는 아픔이겠지만, 더 많은 사람들에게는 거대한 기회의 문이 열리는 셈이니까요.</p>
+                    
+                </div>
+                
+                <blockquote class="blog-quote">
+                    “지식에 대한 접근권을 제약했던 성벽이 무너지고 있습니다. 한글이 조선의 경제를 살렸듯, 보편적 AI는 새로운 지식의 대중화를 이끌 것입니다.”
+                </blockquote>
+                
+            </div>
+            
+            <div class="blog-section">
+                <h2 class="blog-heading">3. 밸류 크리에이션에서 밸류 캡처로: AI 시대에 진짜 살아남는 비즈니스 모델</h2>
+                
+                <figure class="blog-capture">
+                    <img src="./captures/X0cWKSO9bsk/section_3.jpg" alt="3. 밸류 크리에이션에서 밸류 캡처로: AI 시대에 진짜 살아남는 비즈니스 모델" loading="lazy">
+                    <figcaption>🖼️ 3. 밸류 크리에이션에서 밸류 캡처로: AI 시대에 진짜 살아남는 비즈니스 모델 (22:06)</figcaption>
+                </figure>
+                
+                <div class="blog-section-body">
+                    
+                    <p>재미있는 건 AI가 회계 소프트웨어나 서비스를 아예 무료로 풀어버리고, 대신 기업의 자금 흐름과 재무적 의도를 파악해 대출이나 보험을 중개하는 새로운 비즈니스 모델을 만든다는 대목이었어요. 전통적인 방식으로 가치를 만들어내던(Value Creation) 시대에서, 데이터와 문맥을 읽어내어 가치를 포획하는(Value Capture) 능력으로 게임의 규칙이 바뀌고 있는 거죠.</p>
+                    
+                    <p>이런 변화를 보면서 단순한 기술 도입을 넘어 우리 비즈니스의 돈 줄과 고객의 진짜 의도를 어디서 포착해야 할지 근본적인 질문을 던지게 되었습니다. 결국 AI 시대에 살아남는 기업은 단순히 좋은 물건이나 서비스를 파는 곳이 아니라, 커진 시장 속에서 흐르는 가치를 제대로 낚아채는 곳일 겁니다.</p>
+                    
+                    <p>처음에는 AI가 모든 일자리를 빼앗아 갈까 봐 두려웠지만, 영상을 끝까지 보고 나니 세상은 더 커지고 새로운 부가가치는 계속해서 만들어질 거라는 확신이 생겼어요. 유토피아적인 시선일지라도, 이 거대한 변화의 물결에 두려움 없이 올라타고 싶어졌습니다.</p>
+                    
+                </div>
+                
+                <blockquote class="blog-quote">
+                    “제품을 팔아 돈을 벌던 시대는 가고 있습니다. 이제는 고객의 데이터와 의도 속에서 가치를 포획하는 자가 판을 지배할 것입니다.”
+                </blockquote>
+                
+            </div>
+            
+
+            
+            <div class="blog-conclusion">
+                <div class="blog-conclusion-title">💡 마무리 및 시사점</div>
+                
+                <p>영상을 다 보고 나니 머릿속이 복잡하면서도 한편으로는 심장이 뛰더라고요. AI가 의사나 변호사 같은 전문직을 대체하는 모습을 보며 두려움을 느낄 수도 있겠지만, 결국 이 도구를 어떻게 내 손에 쥐고 생산성을 폭발시키느냐에 따라 완전히 다른 미래가 펼쳐질 거라는 생각이 들었습니다.</p>
+                
+                <p>저 역시 오늘부터 내 일하는 방식을 하나씩 에이전트화하고, 변화하는 지식 노동의 판도 속에서 진짜 가치를 포획하는 법을 치열하게 고민해봐야겠습니다. 새로운 노동 시장의 문이 이미 활짝 열렸으니까요.</p>
+                
+            </div>
+            
+
+            
+            <div class="recommendation-callout">
+                <strong>🎯 이 영상을 추천하는 이유</strong>
+                의사, 변호사, 회계사 등 전문직의 영역까지 무너뜨리며 다가오는 AI 시대의 거대한 변화를 가장 날카롭고 현실적으로 짚어주는 영상입니다. 단순한 기술 이야기를 넘어 앞으로 우리가 어떻게 일하고 살아남아야 할지 깊은 통찰을 얻고 싶다면 꼭 한번 시간을 내어 보시길 강력 추천합니다.
+            </div>
+            
+        </article>
+        
+
+        <!-- PPTX Actions -->
+        <div class="section-title" style="margin-bottom: 16px;">📊 요약 자료 (PPTX)</div>
+        <div class="btn-row">
+            <a href="./anthropic-and-the-future-of-knowledge-work.pptx" class="btn btn-download" download>⬇️ PPTX 다운로드</a>
+            <button class="btn btn-preview active" id="togglePreview" onclick="togglePreview()">🙈 미리보기 닫기</button>
+        </div>
+
+        <!-- PPTX Preview -->
+        <div class="preview-tabs show" id="previewSection">
+            <div class="tab-header">
+                <button class="tab-btn active" onclick="switchTab('html')">HTML 프리뷰</button>
+                <button class="tab-btn" onclick="switchTab('office')">Office Online 뷰어</button>
+            </div>
+            <div class="tab-content">
+                <!-- HTML Rendered Slide -->
+                <div class="tab-pane active" id="tab-html">
+                    <div class="carousel-wrapper" style="position: relative; overflow: hidden; width: 100%;">
+                        
+                        <!-- Slide 1: Cover & Overview -->
+                        <div class="slide-item active-slide" id="slide-page-1">
+                            <div class="slide-preview" style="min-height: 380px; display: flex; flex-direction: column;">
+                                <div class="sp-cat" style="font-size: 1.15rem; font-weight: 700;">[ 비즈니스 ]</div>
+                                <div class="sp-title" style="font-size: clamp(1.8rem, 4.5vw, 2.8rem); font-weight: 800; line-height: 1.3; color: #fff; margin-top: 10px;">앤트로픽의 지식노동 도장깨기, 우리 일과 비즈니스의 판도가 완전히 뒤집히고 있습니다</div>
+                                <div class="sp-divider" style="background: #667eea; width: 100px; height: 4px; margin: 20px 0;"></div>
+                                <div class="sp-overview" style="font-size: 1.35rem; line-height: 1.8; color: var(--text-secondary);">앤트로픽을 비롯한 프런티어 AI 모델이 의사, 변호사, 회계사 등 고도의 전문직 영역까지 빠르게 파고들며 지식노동의 패러다임을 송두리째 바꾸고 있습니다. 단순한 업무 자동화를 넘어 비즈니스 모델과 가치 창출 방식 자체가 재정의되는 거대한 전환기를 맞아, 우리는 AI를 활용해 새로운 기회를 포착하는 '가치 포획' 능력을 길러야 합니다.</div>
+                                <div class="sp-footer" style="margin-top: auto; font-size: 0.8rem; color: #888;">Slide 1 / 5 (Cover)</div>
+                            </div>
+                        </div>
+
+                        <!-- Slides 2, 3, 4: Insights -->
+                        
+                        <div class="slide-item" id="slide-page-2" style="display: none;">
+                            <div class="slide-preview" style="min-height: 380px; display: flex; flex-direction: column;">
+                                <div class="sp-cat" style="color: #667eea; font-weight: bold; font-size: 0.9rem; margin-bottom: 8px;">CORE INSIGHT 01 / 03</div>
+                                
+                                
+                                    
+                                    <div class="sp-title" style="font-size: clamp(1.3rem, 3vw, 1.8rem); font-weight: 800; color: #fff; margin-bottom: 16px; line-height: 1.3;">지식노동의 파괴와 에이전트의 진화</div>
+                                    <div class="sp-divider" style="background: rgba(255,255,255,0.06); width: 100%; height: 1px; margin-bottom: 20px;"></div>
+                                    <div class="sp-overview" style="font-size: 1.15rem; line-height: 1.7; color: var(--text-secondary);">클로드와 오픈AI 등 최신 AI 에이전트가 법률, 재무, 세무 등 전문 지식 영역까지 파고들며 대표와 전문가의 생산성을 수십 배로 폭발시키고 있습니다.</div>
+                                
+                                
+                                <div class="sp-footer" style="margin-top: auto; font-size: 0.8rem; color: #888;">Slide 2 / 5</div>
+                            </div>
+                        </div>
+                        
+                        <div class="slide-item" id="slide-page-3" style="display: none;">
+                            <div class="slide-preview" style="min-height: 380px; display: flex; flex-direction: column;">
+                                <div class="sp-cat" style="color: #667eea; font-weight: bold; font-size: 0.9rem; margin-bottom: 8px;">CORE INSIGHT 02 / 03</div>
+                                
+                                
+                                    
+                                    <div class="sp-title" style="font-size: clamp(1.3rem, 3vw, 1.8rem); font-weight: 800; color: #fff; margin-bottom: 16px; line-height: 1.3;">소프트웨어에서 앱과 웹으로의 전환</div>
+                                    <div class="sp-divider" style="background: rgba(255,255,255,0.06); width: 100%; height: 1px; margin-bottom: 20px;"></div>
+                                    <div class="sp-overview" style="font-size: 1.15rem; line-height: 1.7; color: var(--text-secondary);">고비용의 전통적 소프트웨어나 복잡한 코딩 없이도 누구나 자신만의 맞춤형 도구를 뚝딱 만들어 쓰는 바이브 코딩 시대가 열렸습니다.</div>
+                                
+                                
+                                <div class="sp-footer" style="margin-top: auto; font-size: 0.8rem; color: #888;">Slide 3 / 5</div>
+                            </div>
+                        </div>
+                        
+                        <div class="slide-item" id="slide-page-4" style="display: none;">
+                            <div class="slide-preview" style="min-height: 380px; display: flex; flex-direction: column;">
+                                <div class="sp-cat" style="color: #667eea; font-weight: bold; font-size: 0.9rem; margin-bottom: 8px;">CORE INSIGHT 03 / 03</div>
+                                
+                                
+                                    
+                                    <div class="sp-title" style="font-size: clamp(1.3rem, 3vw, 1.8rem); font-weight: 800; color: #fff; margin-bottom: 16px; line-height: 1.3;">보편적 지식 접근권과 새로운 번영</div>
+                                    <div class="sp-divider" style="background: rgba(255,255,255,0.06); width: 100%; height: 1px; margin-bottom: 20px;"></div>
+                                    <div class="sp-overview" style="font-size: 1.15rem; line-height: 1.7; color: var(--text-secondary);">한글 창제나 유튜브 등장처럼 AI가 전문가들의 전유물이던 고급 지식을 대중화시키면서 사회 전체의 저변을 넓히고 새로운 비즈니스 모델을 낳고 있습니다.</div>
+                                
+                                
+                                <div class="sp-footer" style="margin-top: auto; font-size: 0.8rem; color: #888;">Slide 4 / 5</div>
+                            </div>
+                        </div>
+                        
+
+                        <!-- Slide 5: Outro & Recommendation -->
+                        <div class="slide-item" id="slide-page-5" style="display: none;">
+                            <div class="slide-preview" style="min-height: 380px; display: flex; flex-direction: column;">
+                                <div class="sp-cat" style="color: #ff6b6b; font-weight: bold; font-size: 0.9rem; margin-bottom: 12px;">🎯 AI 추천사 및 시청 가치</div>
+                                <div class="sp-overview" style="font-size: 1.15rem; line-height: 1.6; color: var(--text-primary); font-style: italic; background: rgba(255,255,255,0.02); padding: 20px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.05); margin-bottom: 20px;">
+                                    "의사, 변호사, 회계사 등 전문직의 영역까지 무너뜨리며 다가오는 AI 시대의 거대한 변화를 가장 날카롭고 현실적으로 짚어주는 영상입니다. 단순한 기술 이야기를 넘어 앞으로 우리가 어떻게 일하고 살아남아야 할지 깊은 통찰을 얻고 싶다면 꼭 한번 시간을 내어 보시길 강력 추천합니다."
+                                </div>
+                                <div class="sp-footer" style="margin-top: auto; font-size: 0.8rem; color: #888;">
+                                    Keywords: AI에이전트, 앤트로픽, 지식노동, 바이브코딩, 비즈니스모델, 생산성혁신 | 🔗 https://youtu.be/X0cWKSO9bsk | Slide 5 / 5
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Slide Controller buttons -->
+                    <div class="slide-controls" style="display: flex; align-items: center; justify-content: space-between; margin-top: 16px; padding: 0 10px;">
+                        <button class="btn btn-preview" onclick="prevSlide()" id="btn-prev-slide" style="padding: 8px 16px; font-size: 0.9rem; margin: 0; min-width: 80px;">◀ 이전</button>
+                        <span id="slide-indicator" style="font-size: 0.95rem; font-weight: 600; color: var(--text-secondary);">1 / 5</span>
+                        <button class="btn btn-preview" onclick="nextSlide()" id="btn-next-slide" style="padding: 8px 16px; font-size: 0.9rem; margin: 0; min-width: 80px;">다음 ▶</button>
+                    </div>
+
+                    <!-- Inline Slider JS -->
+                    <script>
+                        let currentSlideIndex = 1;
+                        const totalSlides = 5;
+
+                        function updateSlideUI() {
+                            // 모든 슬라이드 숨기기
+                            for (let i = 1; i <= totalSlides; i++) {
+                                const slide = document.getElementById('slide-page-' + i);
+                                if (slide) {
+                                    if (i === currentSlideIndex) {
+                                        slide.style.display = 'block';
+                                    } else {
+                                        slide.style.display = 'none';
+                                    }
+                                }
+                            }
+                            // 인디케이터 업데이트
+                            document.getElementById('slide-indicator').textContent = currentSlideIndex + ' / ' + totalSlides;
+                            
+                            // 버튼 비활성화 및 불투명도 조절
+                            const btnPrev = document.getElementById('btn-prev-slide');
+                            const btnNext = document.getElementById('btn-next-slide');
+                            
+                            btnPrev.disabled = (currentSlideIndex === 1);
+                            btnNext.disabled = (currentSlideIndex === totalSlides);
+                            
+                            btnPrev.style.opacity = (currentSlideIndex === 1) ? '0.4' : '1';
+                            btnNext.style.opacity = (currentSlideIndex === totalSlides) ? '0.4' : '1';
+                            btnPrev.style.cursor = (currentSlideIndex === 1) ? 'not-allowed' : 'pointer';
+                            btnNext.style.cursor = (currentSlideIndex === totalSlides) ? 'not-allowed' : 'pointer';
+                        }
+
+                        function nextSlide() {
+                            if (currentSlideIndex < totalSlides) {
+                                currentSlideIndex++;
+                                updateSlideUI();
+                            }
+                        }
+
+                        function prevSlide() {
+                            if (currentSlideIndex > 1) {
+                                currentSlideIndex--;
+                                updateSlideUI();
+                            }
+                        }
+
+                        // DOM 로드 완료 후 실행
+                        document.addEventListener("DOMContentLoaded", function() {
+                            updateSlideUI();
+                        });
+                    </script>
+                </div>
+                <!-- Office Online Viewer -->
+                <div class="tab-pane" id="tab-office">
+                    <iframe class="office-viewer" 
+                            src="https://view.officeapps.live.com/op/embed.aspx?src=https%3A//meesokim.github.io/my-youtube-gallary/anthropic-and-the-future-of-knowledge-work.pptx"
+                            loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Comments Section (Utterances) -->
+        
+        <div class="section-title" style="margin-top: 40px; margin-bottom: 16px;">💬 댓글 및 의견</div>
+        <div class="section" style="padding: 20px; background: rgba(30, 30, 50, 0.4); border-radius: 16px; border: 1px solid var(--card-border);">
+            <script src="https://utteranc.es/client.js"
+                    repo="meesokim/my-youtube-gallary"
+                    issue-number="100"
+                    theme="github-dark"
+                    crossorigin="anonymous"
+                    async>
+            </script>
+        </div>
+        
+    </div>
+
+    <footer class="footer">
+        Powered by Gemini AI · <a href="./index.html" style="color:#667eea;text-decoration:none;">갤러리로 돌아가기</a>
+    </footer>
+
+    <script>
+    function togglePreview() {
+        const section = document.getElementById('previewSection');
+        const btn = document.getElementById('togglePreview');
+        const isVisible = section.classList.toggle('show');
+        btn.classList.toggle('active', isVisible);
+        btn.textContent = isVisible ? '🙈 미리보기 닫기' : '👁️ 슬라이드 미리보기';
+    }
+
+    function switchTab(tabName) {
+        document.querySelectorAll('.tab-pane').forEach(p => p.classList.remove('active'));
+        document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+        document.getElementById('tab-' + tabName).classList.add('active');
+        event.target.classList.add('active');
+    }
+    </script>
+</body>
+</html>
